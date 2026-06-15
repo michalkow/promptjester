@@ -1,0 +1,7 @@
+interface:
+  display_name: "Promptjester"
+  short_description: "Write and maintain Promptjester eval suites."
+  default_prompt: "Use $promptjester to add or update Promptjester evals, runPrompt-based benchmarks, config, examples, or regression checks in this repo."
+
+policy:
+  allow_implicit_invocation: true
